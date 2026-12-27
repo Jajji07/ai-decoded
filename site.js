@@ -48,7 +48,7 @@
       if(busy)return;busy=true;go.setAttribute('aria-disabled','true');
       at=(at+1)%scripts.length;
       var sc=scripts[at], pace=calm()?0:1;
-      stage.textContent='';verdict.textContent='';cake.classList.remove('in');
+      stage.textContent='';verdict.textContent='';cake.classList.remove('in');stage.classList.toggle('cakey',sc.right!==undefined);
       sc.start.split(' ').forEach(word);
       var i=0,full=sc.start,prev=null;
       function step(){
